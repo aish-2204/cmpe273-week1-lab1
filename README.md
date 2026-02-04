@@ -1,5 +1,10 @@
 # cmpe273-week1-lab1
 
+## What makes this distributed?
+
+This project is a distributed system because it consists of two independent microservices (Service-A and Service-B) that communicate over the network via HTTP. Each service runs on a separate port and Service-B depends on Service-A to fulfill certain requests. The project demonstrates key distributed system concerns like service availability, timeout handling, and error propagation when one service becomes unavailable.
+
+----
 This project contains two Java microservices built with Spring Boot: **service-a** and **service-b**.
 
 ---
@@ -18,7 +23,7 @@ This project contains two Java microservices built with Spring Boot: **service-a
 
 ### Prerequisites
 
-- Java 11 or higher installed
+- Java 17 or higher installed
 - Maven installed
 
 ### Steps
